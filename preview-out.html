@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dev Preview — Shabbat Times</title>
+<style>
+    body { font-family: -apple-system, "Segoe UI", Arial, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+    .dev-bar { background:#222; color:#eee; padding:.6rem 1rem; border-radius:8px; margin-bottom:1.5rem; font-size:.85rem; direction:ltr; }
+    .dev-bar a { color:#7abaff; }
+        /* Fallback (in case the plugin's inline CSS wasn't captured) */
+    .hebcal-shabbat-table { width:100%; border-collapse:collapse; direction:rtl; text-align:right; }
+    .hebcal-shabbat-table th,.hebcal-shabbat-table td { padding:.5em .75em; border:1px solid #ddd; }
+    .hebcal-shabbat-table thead th { background:#f5f5f5; font-weight:700; }
+    .hebcal-shabbat-table tbody tr:nth-child(even) { background:#fafafa; }
+    .hebcal-shabbat-list { list-style:none; padding:0; margin:0; }
+    .hebcal-shabbat-list li { padding:.4em 0; border-bottom:1px solid #eee; }
+    .hebcal-city { font-weight:700; }
+    .hebcal-candles { color:#c0392b; font-weight:600; }
+    .hebcal-havdalah { color:#2980b9; }
+</style>
+</head>
+<body>
+    <div class="dev-bar">
+        🧪 dev-preview &mdash; not WordPress.
+        Try <a href="?format=table">?format=table</a> ·
+        <a href="?format=list">?format=list</a> ·
+        <a href="?cities=jerusalem,tel-aviv,haifa">?cities=jerusalem,tel-aviv,haifa</a> ·
+        <a href="?nocache=1">?nocache=1</a>
+    </div>
+
+        <div class="hebcal-shabbat-times" dir="rtl" lang="he">
+                    <h3 class="hebcal-shabbat-title">הדלקת נרות השבת</h3>
+        
+                <table class="hebcal-shabbat-table">
+            <thead>
+                <tr>
+                    <th>עיר</th>
+                    <th>הדלקת נרות</th>
+                    <th>הבדלה</th>
+                    <th>פרשה</th>
+                </tr>
+            </thead>
+            <tbody>
+                                <tr>
+                    <td class="hebcal-city">ירושלים</td>
+                    <td class="hebcal-candles">
+                        19:08                    </td>
+                    <td class="hebcal-havdalah">
+                        20:30                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                                <tr>
+                    <td class="hebcal-city">תל אביב</td>
+                    <td class="hebcal-candles">
+                        19:33                    </td>
+                    <td class="hebcal-havdalah">
+                        20:33                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                                <tr>
+                    <td class="hebcal-city">חיפה</td>
+                    <td class="hebcal-candles">
+                        19:22                    </td>
+                    <td class="hebcal-havdalah">
+                        20:35                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                                <tr>
+                    <td class="hebcal-city">באר שבע</td>
+                    <td class="hebcal-candles">
+                        19:31                    </td>
+                    <td class="hebcal-havdalah">
+                        20:31                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                                <tr>
+                    <td class="hebcal-city">נתניה</td>
+                    <td class="hebcal-candles">
+                        19:33                    </td>
+                    <td class="hebcal-havdalah">
+                        20:34                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                                <tr>
+                    <td class="hebcal-city">ראשון לציון</td>
+                    <td class="hebcal-candles">
+                        19:32                    </td>
+                    <td class="hebcal-havdalah">
+                        20:33                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                                <tr>
+                    <td class="hebcal-city">פתח תקוה</td>
+                    <td class="hebcal-candles">
+                        19:32                    </td>
+                    <td class="hebcal-havdalah">
+                        20:33                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                                <tr>
+                    <td class="hebcal-city">אשדוד</td>
+                    <td class="hebcal-candles">
+                        19:32                    </td>
+                    <td class="hebcal-havdalah">
+                        20:33                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                                <tr>
+                    <td class="hebcal-city">אילת</td>
+                    <td class="hebcal-candles">
+                        19:26                    </td>
+                    <td class="hebcal-havdalah">
+                        20:25                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                                <tr>
+                    <td class="hebcal-city">טבריה</td>
+                    <td class="hebcal-candles">
+                        19:31                    </td>
+                    <td class="hebcal-havdalah">
+                        20:32                    </td>
+                    <td class="hebcal-parasha">
+                        פרשת פינחס                    </td>
+                </tr>
+                            </tbody>
+        </table>
+        
+        <p class="hebcal-credit" style="font-size:0.75em;color:#888;">
+            זמני שבת באדיבות            <a href="https://www.hebcal.com/" target="_blank" rel="noopener noreferrer">HebCal.com</a>
+        </p>
+    </div>
+    </body>
+</html>
